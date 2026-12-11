@@ -12,11 +12,7 @@
 <p align="center"><sub>The painting on the right is drawn stroke by stroke from scratch with <a href="https://github.com/acamposuribe/p5.brush">p5.brush</a> — a fox in a forest clearing, an owl at night, a turtle in a pond — inside a hand-drawn charcoal frame. The sketch lives in <code>brush/</code>, open <code>index.html</code> to watch it draw.</sub></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="brush/divider.png" width="880" alt="" />
 </p>
 
 ## Current projects
@@ -36,10 +32,18 @@
 - **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="brush/divider.png" width="880" alt="" />
 </p>
 
-## 📊 Stats
+## Stats
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GeltraxGT&theme=tokyonight" alt="GitHub stats" />
@@ -47,18 +51,10 @@
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GeltraxGT&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GeltraxGT&theme=tokyonight" alt="Profile details and contributions" />
-</p>
-
-<p align="center">
   <img src="brush/divider.png" width="880" alt="" />
 </p>
 
-## 🛠️ Tech stack
+## Tech stack
 
 **languages**
 <br />
@@ -102,13 +98,11 @@
   <img src="brush/divider.png" width="880" alt="" />
 </p>
 
-## ⚡ How I work
+## How I work
 
 - Build fast, ship same day, verify with real builds and tests.
 - Building in public — a LinkedIn post every day at noon.
 - Pattern-first learning: name the pattern, build it, break it, reuse it.
 - Agents do the heavy lifting; I make the calls.
-
----
 
 > Build. Ship. Repeat.
