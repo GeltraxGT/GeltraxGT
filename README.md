@@ -1,3 +1,5 @@
+<p><picture><source srcset="assets/bio.svg"><img src="assets/bio.svg" width="33.3%" align="top" alt="Geltrax — I build games, apps & living worlds." /></picture> <picture><source srcset="brush/brush.gif"><img src="brush/brush.gif" width="65.6%" align="top" alt="Three animals drawn from scratch with p5.brush: a fox, an owl, and a turtle" /></picture></p>
+
 <p align="center">
   <a href="https://github.com/GeltraxGT"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Geltrax+%F0%9F%91%8B;I+build+games%2C+apps+%26+living+worlds;My+whale+grows+with+every+commit+%F0%9F%90%8B" alt="Typing animation" /></a>
 </p>
@@ -7,13 +9,7 @@
   <img src="https://img.shields.io/github/followers/GeltraxGT?style=flat-square" alt="GitHub followers" />
 </p>
 
-## 🖌️ Drawn with p5.brush
-
-<p align="center">
-  <a href="https://github.com/acamposuribe/p5.brush"><img src="brush/brush.gif" width="880" alt="Three animals drawn from scratch with p5.brush: a fox, an owl, and a turtle" /></a>
-</p>
-
-<p align="center"><sub>A fox in a forest clearing, an owl at night, a turtle in a pond — each one drawn stroke by stroke from scratch with <a href="https://github.com/acamposuribe/p5.brush">p5.brush</a> (watercolour, marker, charcoal), inside a hand-drawn charcoal frame. The sketch lives in <code>brush/</code> — open <code>index.html</code> to watch it draw.</sub></p>
+<p align="center"><sub>The painting on the right is drawn stroke by stroke from scratch with <a href="https://github.com/acamposuribe/p5.brush">p5.brush</a> — a fox in a forest clearing, an owl at night, a turtle in a pond — inside a hand-drawn charcoal frame. The sketch lives in <code>brush/</code>, open <code>index.html</code> to watch it draw.</sub></p>
 
 <p align="center">
   <picture>
@@ -22,6 +18,22 @@
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GeltraxGT/GeltraxGT/snake/dist/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+
+## Current projects
+
+### Games
+
+- **[Campfire Cooking](https://github.com/Geltrax69/Campfire_Cooking)** — a living-world game, 875 simulation tests green
+- **[Shadows of the Broken Dynasty](https://github.com/Geltrax69/fast-pace)** — third-person wuxia combat game
+- **[3jsFun2](https://github.com/GeltraxGT/3jsFun2)** — 3D arena shooter in the browser
+
+### Apps & platforms
+
+- **[ScoreCast](https://github.com/Geltrax69/SCORDBOARD_DISPLAY)** — live sepak takraw scoreboard, TV display + scorer phone
+- **[Sepaktraw / UPSTA](https://github.com/Geltrax69/Sepaktraw_2)** — association site + live scores
+- **[Simpedu](https://github.com/Geltrax69/new_Company)** — school platform, less manual work
+- **[MacCleaner](https://github.com/Geltrax69/mac_TaskManager)** — native macOS task manager in Swift
+- **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store
 
 <p align="center">
   <img src="brush/divider.png" width="880" alt="" />
@@ -85,19 +97,6 @@
 <img src="https://img.shields.io/badge/-MCP-111?style=flat-square&logo=anthropic&logoColor=D97757" />
 <img src="https://img.shields.io/badge/-OpenAI-111?style=flat-square&logo=openai&logoColor=10A37F" />
 <img src="https://img.shields.io/badge/-Cursor-111?style=flat-square&logo=cursor&logoColor=ffffff" />
-
-<p align="center">
-  <img src="brush/divider.png" width="880" alt="" />
-</p>
-
-## 🚀 What I'm building
-
-| | |
-|---|---|
-| **[ScoreCast](https://github.com/Geltrax69/SCORDBOARD_DISPLAY)** — live sepak takraw scoreboard, TV display + scorer phone | **[Campfire Cooking](https://github.com/Geltrax69/Campfire_Cooking)** — a living-world game, 875 simulation tests green |
-| **[Shadows of the Broken Dynasty](https://github.com/Geltrax69/fast-pace)** — third-person wuxia combat game | **[Sepaktraw / UPSTA](https://github.com/Geltrax69/Sepaktraw_2)** — association site + live scores |
-| **[3jsFun2](https://github.com/GeltraxGT/3jsFun2)** — 3D arena shooter in the browser | **[MacCleaner](https://github.com/Geltrax69/mac_TaskManager)** — native macOS task manager in Swift |
-| **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store | **[Simpedu](https://github.com/Geltrax69/new_Company)** — school platform, less manual work |
 
 <p align="center">
   <img src="brush/divider.png" width="880" alt="" />
