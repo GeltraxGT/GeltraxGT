@@ -13,5 +13,5 @@
 - **[ScoreCast](https://github.com/Geltrax69/SCORDBOARD_DISPLAY)** — live sepak takraw scoreboard, TV display + scorer phone
 - **[Sepaktraw / UPSTA](https://github.com/Geltrax69/Sepaktraw_2)** — association site + live scores
 - **[Simpedu](https://github.com/Geltrax69/new_Company)** — school platform, less manual work
-- **[MacCleaner](https://github.com/Geltrax69/mac_TaskManager)** — native macOS task manager in Swift
+- **[MacCleaner](https://github.com/Geltrax69/MacCleaner)** — native macOS task manager in Swift
 - **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store
