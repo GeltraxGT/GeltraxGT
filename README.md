@@ -11,10 +11,6 @@
 
 <p align="center"><sub>The painting on the right is drawn stroke by stroke from scratch with <a href="https://github.com/acamposuribe/p5.brush">p5.brush</a> — a fox in a forest clearing, an owl at night, a turtle in a pond — inside a hand-drawn charcoal frame. The sketch lives in <code>brush/</code>, open <code>index.html</code> to watch it draw.</sub></p>
 
-<p align="center">
-  <img src="brush/divider.png" width="880" alt="" />
-</p>
-
 ## Current projects
 
 ### Games
@@ -39,19 +35,11 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="brush/divider.png" width="880" alt="" />
-</p>
-
 ## Stats
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GeltraxGT&theme=tokyonight" alt="GitHub stats" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=GeltraxGT&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="brush/divider.png" width="880" alt="" />
 </p>
 
 ## Tech stack
@@ -93,10 +81,6 @@
 <img src="https://img.shields.io/badge/-MCP-111?style=flat-square&logo=anthropic&logoColor=D97757" />
 <img src="https://img.shields.io/badge/-OpenAI-111?style=flat-square&logo=openai&logoColor=10A37F" />
 <img src="https://img.shields.io/badge/-Cursor-111?style=flat-square&logo=cursor&logoColor=ffffff" />
-
-<p align="center">
-  <img src="brush/divider.png" width="880" alt="" />
-</p>
 
 ## How I work
 
