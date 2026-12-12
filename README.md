@@ -38,8 +38,8 @@
 ## Stats
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GeltraxGT&theme=tokyonight" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=GeltraxGT&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GeltraxGT&theme=tokyonight" alt="GitHub stats" />
+  <img height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=GeltraxGT&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Tech stack
