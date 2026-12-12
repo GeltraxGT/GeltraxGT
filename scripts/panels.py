@@ -361,10 +361,10 @@ def hero_svg():
 # ---------------------------------------------------------------- panel
 # GeltraxGT-only showcase (owner direction 2026-12-12): every chip is a
 # public GeltraxGT repo. Highlight = most recent build.
-PROJECTS = ["Agent Swarm Theatre", "CI Healer", "Paper-to-Playable",
-            "Skill-Info", "School-Everything", "Uniminute",
-            "3jsFun2", "UI Forge"]
-HIGHLIGHT = "Agent Swarm Theatre"
+PROJECTS = ["Pulse Protocol", "Agent Swarm Theatre", "CI Healer",
+            "Paper-to-Playable", "Skill-Info", "Agent Arena",
+            "Idea Incubator", "Repo Pet", "Whisper Encryption"]
+HIGHLIGHT = "Pulse Protocol"
 
 
 def chip_width(name):
@@ -384,7 +384,7 @@ def panel_svg(data):
 
     # --- Now building
     parts.append(text(PAD, 44, "Now building", 18, INK, "700"))
-    parts.append(text(W - PAD, 44, "games · apps · platforms", 12, GREY,
+    parts.append(text(W - PAD, 44, "agents · protocols · platforms", 12, GREY,
                       anchor="end"))
     parts.append(text(PAD, 112, str(data["public_repos"]), 46, INK, "700"))
     parts.append(text(PAD, 132, "public repos", 12, GREY))
