@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121435"><img src="assets/hero.svg?v=202612121435" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121435"><img src="assets/panel.svg?v=202612121435" width="65.6%" align="top" alt="Now building: Pulse Protocol, Agent Swarm Theatre, CI Healer, Paper-to-Playable, Skill-Info, Agent Arena, Idea Incubator, Repo Pet and Whisper Encryption. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121700"><img src="assets/hero.svg?v=202612121700" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121700"><img src="assets/panel.svg?v=202612121700" width="65.6%" align="top" alt="Now building: Teleport RPC, Pulse Protocol, Agent Swarm Theatre, Gravity API, Paper-to-Playable, Idea Incubator, Skill-Info, Hive Mesh and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -41,6 +41,21 @@ New protocols as small production-style examples — RFC-style spec, working imp
 - **[Bolt Format](https://github.com/GeltraxGT/bolt-format)** — zero-copy binary serialisation with random access · [live visualiser](https://geltraxgt.github.io/bolt-format/)
 - **[SmartRoute](https://github.com/GeltraxGT/smartroute)** — latency-aware routing around congestion and dead links · [live demo](https://geltraxgt.github.io/smartroute/)
 - **[CapabilityID](https://github.com/GeltraxGT/capability-id)** — passwordless identity with attenuable capability tokens · [live demo](https://geltraxgt.github.io/capability-id/)
+
+### Connections
+
+New ways of connecting — web, backend and agent-to-agent. Each with a spec, a working implementation and an honest benchmark.
+
+- **[Teleport RPC](https://github.com/GeltraxGT/teleport-rpc)** — code moves to the data: ship a sandboxed function to the server, only the result returns (~25,000× fewer bytes than fetch-raw at 100k rows) · [live demo](https://geltraxgt.github.io/teleport-rpc/)
+- **[Gravity API](https://github.com/GeltraxGT/gravity-api)** — anti-REST intent protocol: declare a freshness budget, the server pulls updates only when worth it (96% fewer messages on bursty data) · [live demo](https://geltraxgt.github.io/gravity-api/)
+- **[DreamCache](https://github.com/GeltraxGT/dreamcache)** — speculative backend that precomputes predicted requests; honest benchmark: dreaming alone loses to a warm reactive cache · [live dashboard](https://geltraxgt.github.io/dreamcache/)
+- **[Hive Mesh](https://github.com/GeltraxGT/hive-mesh)** — visitors relay for each other, so the site keeps serving after the origin dies (simulation) · [live demo](https://geltraxgt.github.io/hive-mesh/)
+- **[Capsule Web](https://github.com/GeltraxGT/capsule-web)** — websites as signed capsules that run fully offline and sync only the delta on reconnect · [live demo](https://geltraxgt.github.io/capsule-web/)
+- **[Agent Market](https://github.com/GeltraxGT/agent-market)** — agents discover, bid and hire each other; escrow and reputation price cheaters out · [live demo](https://geltraxgt.github.io/agent-market/)
+- **[River Streams](https://github.com/GeltraxGT/river-streams)** — backpressure-native streaming: degrade resolution, not the connection · [live demo](https://geltraxgt.github.io/river-streams/)
+- **[Barter Protocol](https://github.com/GeltraxGT/barter-protocol)** — every request negotiates budget vs quality instead of erroring · [live demo](https://geltraxgt.github.io/barter-protocol/)
+- **[Ghost Messages](https://github.com/GeltraxGT/ghost-messages)** — time-locked, self-destructing messages; research toy, not secure messaging · [live demo](https://geltraxgt.github.io/ghost-messages/)
+- **[Replay Protocol](https://github.com/GeltraxGT/replay-protocol)** — deterministic backend: every request a replayable capsule, bugs reproduced exactly · [live demo](https://geltraxgt.github.io/replay-protocol/)
 
 ### Building
 
