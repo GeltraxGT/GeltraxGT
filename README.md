@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121721"><img src="assets/hero.svg?v=202612121721" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121721"><img src="assets/panel.svg?v=202612121721" width="65.6%" align="top" alt="Now building: Chameleon Protocol, Agent Swarm Theatre, Teleport RPC, Thought Protocol, Pulse Protocol, Fossil Web, Skill-Info, Gravity API and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121740"><img src="assets/hero.svg?v=202612121740" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121740"><img src="assets/panel.svg?v=202612121740" width="65.6%" align="top" alt="Now building: Rosetta Gateway, DreamCompiler, Thought Protocol, Chameleon Protocol, Pulse Protocol, Skill-Info, Agent Parliament, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -71,6 +71,21 @@ Ten more, same rules: spec, working implementation, honest benchmark — includi
 - **[Tide Sync](https://github.com/GeltraxGT/tide-sync)** — delay-tolerant sync for intermittent links; ferry scenario 97% delivered vs naive retry's 0% · [live demo](https://geltraxgt.github.io/tide-sync/)
 - **[Auction Bandwidth](https://github.com/GeltraxGT/auction-bandwidth)** — bandwidth auctioned per request with a fairness floor; honestly loses to priority queues on mean latency · [live demo](https://geltraxgt.github.io/auction-bandwidth/)
 - **[Mirror State](https://github.com/GeltraxGT/mirror-state)** — optimistic UI state mirror: zero perceived latency, conflicts surfaced never silently overwritten · [live demo](https://geltraxgt.github.io/mirror-state/)
+
+### Living systems
+
+Crazy slate 3: systems that adapt, heal and govern themselves. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Rosetta Gateway](https://github.com/GeltraxGT/rosetta-gateway)** — universal translator between protocol forms, with every translation loss accounted · [live demo](https://geltraxgt.github.io/rosetta-gateway/)
+- **[DreamCompiler](https://github.com/GeltraxGT/dreamcompiler)** — code that specialises itself from runtime profiles, and rolls back when the profile lies · [live demo](https://geltraxgt.github.io/dreamcompiler/)
+- **[Latency Weather](https://github.com/GeltraxGT/latency-weather)** — internet congestion as weather: forecast skill is horizon-bounded, and forecast-guided routing loses honestly · [live demo](https://geltraxgt.github.io/latency-weather/)
+- **[Agent Parliament](https://github.com/GeltraxGT/agent-parliament)** — agents propose, debate and vote laws for a shared system; bad laws sunset · [live demo](https://geltraxgt.github.io/agent-parliament/)
+- **[Codebase Ecosystem](https://github.com/GeltraxGT/codebase-ecosystem)** — modules as organisms: dead code starves, useful code spreads · [live demo](https://geltraxgt.github.io/codebase-ecosystem/)
+- **[Self-Healing Web](https://github.com/GeltraxGT/self-healing-web)** — sites repair their own broken links and assets with provenance, and refuse semantic rewrites · [live demo](https://geltraxgt.github.io/self-healing-web/)
+- **[Sleep Compute](https://github.com/GeltraxGT/sleep-compute)** — idle devices compute overnight, checkpointed and verified; honest result: churn kills it · [live demo](https://geltraxgt.github.io/sleep-compute/)
+- **[Memory Palace](https://github.com/GeltraxGT/memory-palace)** — spatial memory for agents: rooms, walks and decay; recall ties a flat store while examining 2.25× fewer · [live demo](https://geltraxgt.github.io/memory-palace/)
+- **[Bug Hunter Agents](https://github.com/GeltraxGT/bug-hunter-agents)** — fuzzing agents with strategies and minimised findings; swarm first-find in 2.1 executions · [live demo](https://geltraxgt.github.io/bug-hunter-agents/)
+- **[Living Docs](https://github.com/GeltraxGT/living-docs)** — documentation that executes its own examples, catches its own drift, and withholds corrections when unsure · [live demo](https://geltraxgt.github.io/living-docs/)
 
 ### Building
 
