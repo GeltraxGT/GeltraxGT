@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121759"><img src="assets/hero.svg?v=202612121759" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121759"><img src="assets/panel.svg?v=202612121759" width="65.6%" align="top" alt="Now building: Immune Protocol, Seed Protocol, Language Evolution, Rosetta Gateway, Chameleon Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121815"><img src="assets/hero.svg?v=202612121815" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121815"><img src="assets/panel.svg?v=202612121815" width="65.6%" align="top" alt="Now building: Mycelium Network, Chorus Protocol, Resonance Protocol, Immune Protocol, Rosetta Gateway, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -101,6 +101,21 @@ Systems that evolve, defend and dream. Same rules — spec, working implementati
 - **[Fractal API](https://github.com/GeltraxGT/fractal-api)** — self-similar recursive APIs with zoom budgets · [live demo](https://geltraxgt.github.io/fractal-api/)
 - **[Attention Protocol](https://github.com/GeltraxGT/attention-protocol)** — bandwidth allocated by focus, fairness floor · [live demo](https://geltraxgt.github.io/attention-protocol/)
 - **[Mirror World](https://github.com/GeltraxGT/mirror-world)** — digital twin protocol with divergence alarms · [live demo](https://geltraxgt.github.io/mirror-world/)
+
+### Crazy slate five
+
+Nature patterns, borrowed as protocol shapes. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Mycelium Network](https://github.com/GeltraxGT/mycelium-network)** — fungal routing; hyphae thicken on success, prune the rest · [live demo](https://geltraxgt.github.io/mycelium-network/)
+- **[Cartographer Protocol](https://github.com/GeltraxGT/cartographer-protocol)** — APIs map themselves; traffic draws the chart · [live demo](https://geltraxgt.github.io/cartographer-protocol/)
+- **[Chorus Protocol](https://github.com/GeltraxGT/chorus-protocol)** — consensus by firefly synchronisation, no leader · [live demo](https://geltraxgt.github.io/chorus-protocol/)
+- **[Origami Protocol](https://github.com/GeltraxGT/origami-protocol)** — data folds flat along schema crease patterns · [live demo](https://geltraxgt.github.io/origami-protocol/)
+- **[Sandcastle Protocol](https://github.com/GeltraxGT/sandcastle-protocol)** — services built to dissolve; tide erases, rebuild from recipe · [live demo](https://geltraxgt.github.io/sandcastle-protocol/)
+- **[Pollinator Protocol](https://github.com/GeltraxGT/pollinator-protocol)** — agents carry context between services like pollen · [live demo](https://geltraxgt.github.io/pollinator-protocol/)
+- **[Glacier Protocol](https://github.com/GeltraxGT/glacier-protocol)** — slow data; calving chunks, core-drill retrieval · [live demo](https://geltraxgt.github.io/glacier-protocol/)
+- **[Constellation Protocol](https://github.com/GeltraxGT/constellation-protocol)** — naming by relative position, navigate by landmarks · [live demo](https://geltraxgt.github.io/constellation-protocol/)
+- **[Fermentation Protocol](https://github.com/GeltraxGT/fermentation-protocol)** — data improves with age; starter cultures, spoilage · [live demo](https://geltraxgt.github.io/fermentation-protocol/)
+- **[Resonance Protocol](https://github.com/GeltraxGT/resonance-protocol)** — requests as waves; amplify or cancel · [live demo](https://geltraxgt.github.io/resonance-protocol/)
 
 ### Building
 
