@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121740"><img src="assets/hero.svg?v=202612121740" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121740"><img src="assets/panel.svg?v=202612121740" width="65.6%" align="top" alt="Now building: Rosetta Gateway, DreamCompiler, Thought Protocol, Chameleon Protocol, Pulse Protocol, Skill-Info, Agent Parliament, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121759"><img src="assets/hero.svg?v=202612121759" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121759"><img src="assets/panel.svg?v=202612121759" width="65.6%" align="top" alt="Now building: Immune Protocol, Seed Protocol, Language Evolution, Rosetta Gateway, Chameleon Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -86,6 +86,21 @@ Crazy slate 3: systems that adapt, heal and govern themselves. Same rules — sp
 - **[Memory Palace](https://github.com/GeltraxGT/memory-palace)** — spatial memory for agents: rooms, walks and decay; recall ties a flat store while examining 2.25× fewer · [live demo](https://geltraxgt.github.io/memory-palace/)
 - **[Bug Hunter Agents](https://github.com/GeltraxGT/bug-hunter-agents)** — fuzzing agents with strategies and minimised findings; swarm first-find in 2.1 executions · [live demo](https://geltraxgt.github.io/bug-hunter-agents/)
 - **[Living Docs](https://github.com/GeltraxGT/living-docs)** — documentation that executes its own examples, catches its own drift, and withholds corrections when unsure · [live demo](https://geltraxgt.github.io/living-docs/)
+
+### Crazy slate four
+
+Systems that evolve, defend and dream. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Language Evolution](https://github.com/GeltraxGT/language-evolution)** — agents evolve their own protocol language; dialects diverge, translation emerges · [live demo](https://geltraxgt.github.io/language-evolution/)
+- **[Immune Protocol](https://github.com/GeltraxGT/immune-protocol)** — antibody detectors, memory cells, vaccination; sharing memory is the whole game · [live demo](https://geltraxgt.github.io/immune-protocol/)
+- **[Seed Protocol](https://github.com/GeltraxGT/seed-protocol)** — a 140-byte seed grows a whole app, byte-identical · [live demo](https://geltraxgt.github.io/seed-protocol/)
+- **[TimeBank](https://github.com/GeltraxGT/timebank)** — latency trading market; bank patience, borrow urgency · [live demo](https://geltraxgt.github.io/timebank/)
+- **[Diplomacy Protocol](https://github.com/GeltraxGT/diplomacy-protocol)** — services negotiate treaties, sanctions enforced by alliances · [live demo](https://geltraxgt.github.io/diplomacy-protocol/)
+- **[Dream Consolidation](https://github.com/GeltraxGT/dream-consolidation)** — systems dream offline; retention without forgetting · [live demo](https://geltraxgt.github.io/dream-consolidation/)
+- **[Gravity Wells](https://github.com/GeltraxGT/gravity-wells)** — compute migrates toward data mass · [live demo](https://geltraxgt.github.io/gravity-wells/)
+- **[Fractal API](https://github.com/GeltraxGT/fractal-api)** — self-similar recursive APIs with zoom budgets · [live demo](https://geltraxgt.github.io/fractal-api/)
+- **[Attention Protocol](https://github.com/GeltraxGT/attention-protocol)** — bandwidth allocated by focus, fairness floor · [live demo](https://geltraxgt.github.io/attention-protocol/)
+- **[Mirror World](https://github.com/GeltraxGT/mirror-world)** — digital twin protocol with divergence alarms · [live demo](https://geltraxgt.github.io/mirror-world/)
 
 ### Building
 
