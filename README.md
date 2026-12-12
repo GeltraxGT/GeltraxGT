@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121107"><img src="assets/hero.svg?v=202612121107" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121107"><img src="assets/panel.svg?v=202612121107" width="65.6%" align="top" alt="Now building: Campfire Cooking, CI Healer, Paper-to-Playable, Agent Swarm Theatre, Ask My Repos, Commit Archaeologist, MacCleaner, Papier and Skill-Info. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121315"><img src="assets/hero.svg?v=202612121315" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121315"><img src="assets/panel.svg?v=202612121315" width="65.6%" align="top" alt="Now building: Campfire Cooking, CI Healer, Paper-to-Playable, Agent Swarm Theatre, Ask My Repos, Commit Archaeologist, MacCleaner, Papier and Skill-Info. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 ## Current projects
 
@@ -22,7 +22,7 @@ AI agents + RAG, real working demos.
 
 - **[MacCleaner](https://github.com/Geltrax69/MacCleaner)** — native macOS task manager in Swift
 - **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store
-- **[Skill-Info](https://github.com/GeltraxGT/Skill-Info)** — 674 categorized agent skills, downloadable library
+- **[Skill-Info](https://github.com/GeltraxGT/Skill-Info)** — agent skills + UI component, icon and font library, downloadable
 - **[email-threat-platform](https://github.com/Geltrax69/email-threat-platform)** — suspicious-email analysis with forensic scoring and reports
 - **[Motoring Gazette](https://github.com/Geltrax69/1900s_NewsPaper_Style)** — 1900s newspaper-style motoring magazine
 - **[screesaver](https://github.com/Geltrax69/screesaver)** — animated lockscreen-style screensaver, four motion scenes
