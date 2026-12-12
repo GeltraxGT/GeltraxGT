@@ -22,6 +22,12 @@ import urllib.request
 LOGIN = "GeltraxGT"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Repos excluded from the language byte-share computation only (they still
+# count toward public repos and contributions). Skill-Info is a library of
+# tens of thousands of collected component/icon files; its bytes would swamp
+# the languages of the code actually written here.
+LANGUAGE_EXCLUDE_REPOS = {"Skill-Info"}
+
 # ---------------------------------------------------------------- palette
 CARD_BG = "#0b0f14"
 CARD_BORDER = "#1e2833"
@@ -487,6 +493,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
                  privacy: PUBLIC) {
       totalCount
       nodes {
+        name
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
@@ -542,6 +549,8 @@ def shape(raw):
         labels.append((label, wi))
     langs = {}
     for repo in user["repositories"]["nodes"]:
+        if repo.get("name") in LANGUAGE_EXCLUDE_REPOS:
+            continue
         for e in repo["languages"]["edges"]:
             name = e["node"]["name"]
             entry = langs.setdefault(
