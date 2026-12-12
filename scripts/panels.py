@@ -353,8 +353,9 @@ def hero_svg():
 
 
 # ---------------------------------------------------------------- panel
-PROJECTS = ["Campfire Cooking", "Shadows of the Broken Dynasty", "3jsFun2",
-            "ScoreCast", "Sepaktraw / UPSTA", "Simpedu", "MacCleaner", "Papier"]
+PROJECTS = ["Campfire Cooking", "CI Healer", "Paper-to-Playable",
+            "Ask My Repos", "Commit Archaeologist", "MacCleaner",
+            "Papier", "Skill-Info"]
 HIGHLIGHT = "Campfire Cooking"
 
 
