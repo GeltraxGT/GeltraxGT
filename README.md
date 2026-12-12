@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612120518"><img src="assets/hero.svg?v=202612120518" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612120518"><img src="assets/panel.svg?v=202612120518" width="65.6%" align="top" alt="Now building: Campfire Cooking, Shadows of the Broken Dynasty, 3jsFun2, ScoreCast, Sepaktraw / UPSTA, Simpedu, MacCleaner and Papier. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612120800"><img src="assets/hero.svg?v=202612120800" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612120800"><img src="assets/panel.svg?v=202612120800" width="65.6%" align="top" alt="Now building: Campfire Cooking, CI Healer, Paper-to-Playable, Ask My Repos, Commit Archaeologist, MacCleaner, Papier and Skill-Info. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 ## Current projects
 
@@ -8,10 +8,22 @@
 - **[Shadows of the Broken Dynasty](https://github.com/Geltrax69/fast-pace)** — third-person wuxia combat game
 - **[3jsFun2](https://github.com/GeltraxGT/3jsFun2)** — 3D arena shooter in the browser
 
+### Crazy Concepts
+
+AI agents + RAG, real working demos.
+
+- **[Ask My Repos](https://github.com/Geltrax69/ask-my-repos)** — RAG over my public repos, answers cited to file and line
+- **[Commit Archaeologist](https://github.com/Geltrax69/commit-archaeologist)** — why does this code exist? Answered from commits, PRs and issues
+- **[CI Healer](https://github.com/GeltraxGT/ci-healer)** — diagnoses failing GitHub Actions and opens fix PRs · [live dashboard](https://geltraxgt.github.io/ci-healer/)
+- **[Paper-to-Playable](https://github.com/GeltraxGT/paper-to-playable)** — research paper in, interactive algorithm demo out · [live gallery](https://geltraxgt.github.io/paper-to-playable/)
+
 ### Apps & platforms
 
-- **[ScoreCast](https://github.com/Geltrax69/SCORDBOARD_DISPLAY)** — live sepak takraw scoreboard, TV display + scorer phone
-- **[Sepaktraw / UPSTA](https://github.com/Geltrax69/Sepaktraw_2)** — association site + live scores
-- **[Simpedu](https://github.com/Geltrax69/new_Company)** — school platform, less manual work
 - **[MacCleaner](https://github.com/Geltrax69/MacCleaner)** — native macOS task manager in Swift
 - **[Papier](https://github.com/Geltrax69/Crazy_Wallpaper)** — editorial wallpaper store
+- **[Skill-Info](https://github.com/GeltraxGT/Skill-Info)** — 674 categorized agent skills, downloadable library
+- **[email-threat-platform](https://github.com/Geltrax69/email-threat-platform)** — suspicious-email analysis with forensic scoring and reports
+- **[Motoring Gazette](https://github.com/Geltrax69/1900s_NewsPaper_Style)** — 1900s newspaper-style motoring magazine
+- **[screesaver](https://github.com/Geltrax69/screesaver)** — animated lockscreen-style screensaver, four motion scenes
+- **[Leetcode_Automation](https://github.com/Geltrax69/Leetcode_Automation)** — daily problem fetch and prep, read-only
+- **[mood-app-ui](https://github.com/Geltrax69/mood-app-ui)** — mood check-in app UI in Flutter
