@@ -360,14 +360,14 @@ def hero_svg():
 
 # ---------------------------------------------------------------- panel
 # GeltraxGT-only showcase (owner direction 2026-12-12): every chip is a
-# public GeltraxGT repo. Highlight = newest flagship (crazy slate 5 lead).
-# Mix: slate 5 (Mycelium/Chorus/Resonance), slate 4 (Immune),
-# slate 3 (Rosetta), Future Stack (Pulse), connections (Teleport),
+# public GeltraxGT repo. Highlight = newest flagship (crazy slate 6 lead).
+# Mix: slate 6 (Kintsugi/Lighthouse/Sonar), slate 5 (Mycelium),
+# slate 4 (Immune), Future Stack (Pulse), connections (Teleport),
 # Crazy Concepts (CI Healer) and Skill-Info. Order wraps 3x3.
-PROJECTS = ["Mycelium Network", "Chorus Protocol", "Resonance Protocol",
-            "Immune Protocol", "Rosetta Gateway", "Pulse Protocol",
+PROJECTS = ["Kintsugi Protocol", "Lighthouse Protocol", "Sonar Protocol",
+            "Mycelium Network", "Immune Protocol", "Pulse Protocol",
             "Skill-Info", "Teleport RPC", "CI Healer"]
-HIGHLIGHT = "Mycelium Network"
+HIGHLIGHT = "Kintsugi Protocol"
 
 
 def chip_width(name):
@@ -387,7 +387,7 @@ def panel_svg(data):
 
     # --- Now building
     parts.append(text(PAD, 44, "Now building", 18, INK, "700"))
-    parts.append(text(W - PAD, 44, "agents · protocols · nature patterns", 12, GREY,
+    parts.append(text(W - PAD, 44, "agents · protocols · craft &amp; instruments", 12, GREY,
                       anchor="end"))
     parts.append(text(PAD, 112, str(data["public_repos"]), 46, INK, "700"))
     parts.append(text(PAD, 132, "public repos", 12, GREY))
@@ -483,7 +483,7 @@ def panel_svg(data):
 
 # ---------------------------------------------------------------- data
 QUERY = """
-query($login: String!, $from: DateTime!, $to: DateTime!) {
+query($login: String!, $from: DateTime!, $to: DateTime!, $cursor: String) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
       totalCommitContributions
@@ -494,9 +494,10 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
         weeks { contributionDays { date contributionCount weekday } }
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false,
-                 privacy: PUBLIC) {
+    repositories(first: 100, after: $cursor, ownerAffiliations: OWNER,
+                 isFork: false, privacy: PUBLIC) {
       totalCount
+      pageInfo { hasNextPage endCursor }
       nodes {
         name
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
@@ -509,22 +510,51 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 """
 
 
+def merge_repo_pages(pages):
+    """Merge paginated GraphQL responses into one, verifying that the
+    fetched repository nodes cover totalCount exactly (language shares
+    must span every public repo, not just the first page)."""
+    first = pages[0]
+    repos = first["data"]["user"]["repositories"]
+    nodes = []
+    for page in pages:
+        nodes.extend(page["data"]["user"]["repositories"]["nodes"])
+    if len(nodes) != repos["totalCount"]:
+        raise ValueError(
+            f"repository pagination incomplete: fetched {len(nodes)} of "
+            f"{repos['totalCount']} public repos")
+    repos["nodes"] = nodes
+    return first
+
+
 def fetch(token):
     today = datetime.datetime.now(datetime.timezone.utc).date()
     frm = today - datetime.timedelta(days=364)
-    body = json.dumps({
-        "query": QUERY,
-        "variables": {"login": LOGIN,
-                      "from": f"{frm.isoformat()}T00:00:00Z",
-                      "to": f"{today.isoformat()}T23:59:59Z"},
-    }).encode()
-    req = urllib.request.Request(
-        "https://api.github.com/graphql", data=body, method="POST",
-        headers={"Authorization": f"Bearer {token}",
-                 "Content-Type": "application/json",
-                 "User-Agent": "geltraxgt-panels"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    pages = []
+    cursor = None
+    while True:
+        body = json.dumps({
+            "query": QUERY,
+            "variables": {"login": LOGIN,
+                          "from": f"{frm.isoformat()}T00:00:00Z",
+                          "to": f"{today.isoformat()}T23:59:59Z",
+                          "cursor": cursor},
+        }).encode()
+        req = urllib.request.Request(
+            "https://api.github.com/graphql", data=body, method="POST",
+            headers={"Authorization": f"Bearer {token}",
+                     "Content-Type": "application/json",
+                     "User-Agent": "geltraxgt-panels"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            page = json.loads(r.read())
+        if "errors" in page:
+            return page
+        pages.append(page)
+        info = page["data"]["user"]["repositories"]["pageInfo"]
+        if not info["hasNextPage"]:
+            break
+        cursor = info["endCursor"]
+    return merge_repo_pages(pages)
 
 
 def shape(raw):
@@ -552,8 +582,13 @@ def shape(raw):
         if labels and wi - labels[-1][1] < 6:
             continue
         labels.append((label, wi))
+    repos = user["repositories"]
+    if len(repos["nodes"]) != repos["totalCount"]:
+        raise ValueError(
+            f"repository data incomplete: {len(repos['nodes'])} nodes for "
+            f"{repos['totalCount']} public repos (pagination required)")
     langs = {}
-    for repo in user["repositories"]["nodes"]:
+    for repo in repos["nodes"]:
         if repo.get("name") in LANGUAGE_EXCLUDE_REPOS:
             continue
         for e in repo["languages"]["edges"]:
