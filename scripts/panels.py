@@ -359,10 +359,12 @@ def hero_svg():
 
 
 # ---------------------------------------------------------------- panel
-PROJECTS = ["Campfire Cooking", "CI Healer", "Paper-to-Playable",
-            "Agent Swarm Theatre", "Ask My Repos", "Commit Archaeologist",
-            "MacCleaner", "Papier", "Skill-Info"]
-HIGHLIGHT = "Campfire Cooking"
+# GeltraxGT-only showcase (owner direction 2026-12-12): every chip is a
+# public GeltraxGT repo. Highlight = most recent build.
+PROJECTS = ["Agent Swarm Theatre", "CI Healer", "Paper-to-Playable",
+            "Skill-Info", "School-Everything", "Uniminute",
+            "3jsFun2", "UI Forge"]
+HIGHLIGHT = "Agent Swarm Theatre"
 
 
 def chip_width(name):
