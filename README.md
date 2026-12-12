@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121815"><img src="assets/hero.svg?v=202612121815" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121815"><img src="assets/panel.svg?v=202612121815" width="65.6%" align="top" alt="Now building: Mycelium Network, Chorus Protocol, Resonance Protocol, Immune Protocol, Rosetta Gateway, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121847"><img src="assets/hero.svg?v=202612121847" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121847"><img src="assets/panel.svg?v=202612121847" width="65.6%" align="top" alt="Now building: Kintsugi Protocol, Lighthouse Protocol, Sonar Protocol, Mycelium Network, Immune Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -116,6 +116,21 @@ Nature patterns, borrowed as protocol shapes. Same rules — spec, working imple
 - **[Constellation Protocol](https://github.com/GeltraxGT/constellation-protocol)** — naming by relative position, navigate by landmarks · [live demo](https://geltraxgt.github.io/constellation-protocol/)
 - **[Fermentation Protocol](https://github.com/GeltraxGT/fermentation-protocol)** — data improves with age; starter cultures, spoilage · [live demo](https://geltraxgt.github.io/fermentation-protocol/)
 - **[Resonance Protocol](https://github.com/GeltraxGT/resonance-protocol)** — requests as waves; amplify or cancel · [live demo](https://geltraxgt.github.io/resonance-protocol/)
+
+### Crazy slate six
+
+Craft and instruments, borrowed as protocol shapes. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Lighthouse Protocol](https://github.com/GeltraxGT/lighthouse-protocol)** — beacons guide lost requests through fog · [live demo](https://geltraxgt.github.io/lighthouse-protocol/)
+- **[Railway Protocol](https://github.com/GeltraxGT/railway-protocol)** — scheduling as signalling; route locking, no deadlocks · [live demo](https://geltraxgt.github.io/railway-protocol/)
+- **[Canal Lock Protocol](https://github.com/GeltraxGT/canal-lock-protocol)** — rate limiting as locks; chambers batch through · [live demo](https://geltraxgt.github.io/canal-lock-protocol/)
+- **[Kintsugi Protocol](https://github.com/GeltraxGT/kintsugi-protocol)** — visible mending; gold seams record provenance · [live demo](https://geltraxgt.github.io/kintsugi-protocol/)
+- **[Labyrinth Protocol](https://github.com/GeltraxGT/labyrinth-protocol)** — maze routing with Ariadne thread · [live demo](https://geltraxgt.github.io/labyrinth-protocol/)
+- **[Elevator Protocol](https://github.com/GeltraxGT/elevator-protocol)** — request batching as elevator sweeps · [live demo](https://geltraxgt.github.io/elevator-protocol/)
+- **[Sonar Protocol](https://github.com/GeltraxGT/sonar-protocol)** — discovery by ping, stealth by listening · [live demo](https://geltraxgt.github.io/sonar-protocol/)
+- **[Quipu Protocol](https://github.com/GeltraxGT/quipu-protocol)** — knotted-cord records, tactile encoding · [live demo](https://geltraxgt.github.io/quipu-protocol/)
+- **[Compass Protocol](https://github.com/GeltraxGT/compass-protocol)** — direction not destination; gradient following · [live demo](https://geltraxgt.github.io/compass-protocol/)
+- **[Observatory Protocol](https://github.com/GeltraxGT/observatory-protocol)** — scarce telescope time against weather · [live demo](https://geltraxgt.github.io/observatory-protocol/)
 
 ### Building
 
