@@ -360,15 +360,14 @@ def hero_svg():
 
 # ---------------------------------------------------------------- panel
 # GeltraxGT-only showcase (owner direction 2026-12-12): every chip is a
-# public GeltraxGT repo. Highlight = newest flagship (connections slate
-# lead, strongest benchmark). Mix: connections (Teleport/Gravity/Hive),
-# Future Stack (Pulse), Crazy Concepts (CI Healer, Paper-to-Playable,
-# Agent Swarm Theatre), agent slate (Idea Incubator; Repo Pet is already
-# the Pip embed below the panels) and Skill-Info. Order wraps 3x3.
-PROJECTS = ["Teleport RPC", "Pulse Protocol", "Agent Swarm Theatre",
-            "Gravity API", "Paper-to-Playable", "Idea Incubator",
-            "Skill-Info", "Hive Mesh", "CI Healer"]
-HIGHLIGHT = "Teleport RPC"
+# public GeltraxGT repo. Highlight = newest flagship (connections slate 2
+# lead). Mix: connections-2 (Chameleon/Thought/Fossil), connections
+# (Teleport/Gravity), Future Stack (Pulse), Crazy Concepts (CI Healer,
+# Agent Swarm Theatre) and Skill-Info. Order wraps 3x3.
+PROJECTS = ["Chameleon Protocol", "Agent Swarm Theatre", "Teleport RPC",
+            "Thought Protocol", "Pulse Protocol", "Fossil Web",
+            "Skill-Info", "Gravity API", "CI Healer"]
+HIGHLIGHT = "Chameleon Protocol"
 
 
 def chip_width(name):
