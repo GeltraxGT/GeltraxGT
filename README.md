@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121700"><img src="assets/hero.svg?v=202612121700" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121700"><img src="assets/panel.svg?v=202612121700" width="65.6%" align="top" alt="Now building: Teleport RPC, Pulse Protocol, Agent Swarm Theatre, Gravity API, Paper-to-Playable, Idea Incubator, Skill-Info, Hive Mesh and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121721"><img src="assets/hero.svg?v=202612121721" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121721"><img src="assets/panel.svg?v=202612121721" width="65.6%" align="top" alt="Now building: Chameleon Protocol, Agent Swarm Theatre, Teleport RPC, Thought Protocol, Pulse Protocol, Fossil Web, Skill-Info, Gravity API and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -56,6 +56,21 @@ New ways of connecting — web, backend and agent-to-agent. Each with a spec, a 
 - **[Barter Protocol](https://github.com/GeltraxGT/barter-protocol)** — every request negotiates budget vs quality instead of erroring · [live demo](https://geltraxgt.github.io/barter-protocol/)
 - **[Ghost Messages](https://github.com/GeltraxGT/ghost-messages)** — time-locked, self-destructing messages; research toy, not secure messaging · [live demo](https://geltraxgt.github.io/ghost-messages/)
 - **[Replay Protocol](https://github.com/GeltraxGT/replay-protocol)** — deterministic backend: every request a replayable capsule, bugs reproduced exactly · [live demo](https://geltraxgt.github.io/replay-protocol/)
+
+#### Connections, round two
+
+Ten more, same rules: spec, working implementation, honest benchmark — including the losses.
+
+- **[Chameleon Protocol](https://github.com/GeltraxGT/chameleon-protocol)** — a connection that morphs itself text → binary → compressed → batched by traffic (~6× fewer bytes on mixed workloads) · [live demo](https://geltraxgt.github.io/chameleon-protocol/)
+- **[Scent Routing](https://github.com/GeltraxGT/scent-routing)** — ant-colony load balancing: pheromone trails on fast paths, no controller · [live demo](https://geltraxgt.github.io/scent-routing/)
+- **[Fossil Web](https://github.com/GeltraxGT/fossil-web)** — append-only web: every version fossilised, time-addressable URLs, backdated fossils rejected · [live demo](https://geltraxgt.github.io/fossil-web/)
+- **[Hologram Protocol](https://github.com/GeltraxGT/hologram-protocol)** — erasure-coded web: any k of n shards reconstruct the whole · [live demo](https://geltraxgt.github.io/hologram-protocol/)
+- **[Superposition Requests](https://github.com/GeltraxGT/superposition-requests)** — multiple intents in one request, server collapses to the best satisfiable and explains why · [live demo](https://geltraxgt.github.io/superposition-requests/)
+- **[Sleepy Servers](https://github.com/GeltraxGT/sleepy-servers)** — energy-aware backend: servers sleep, wake on budget (−42% energy in simulation) · [live demo](https://geltraxgt.github.io/sleepy-servers/)
+- **[Thought Protocol](https://github.com/GeltraxGT/thought-protocol)** — agents share reasoning, not just results; wins when an agent is poisoned, not when all are honest · [live demo](https://geltraxgt.github.io/thought-protocol/)
+- **[Tide Sync](https://github.com/GeltraxGT/tide-sync)** — delay-tolerant sync for intermittent links; ferry scenario 97% delivered vs naive retry's 0% · [live demo](https://geltraxgt.github.io/tide-sync/)
+- **[Auction Bandwidth](https://github.com/GeltraxGT/auction-bandwidth)** — bandwidth auctioned per request with a fairness floor; honestly loses to priority queues on mean latency · [live demo](https://geltraxgt.github.io/auction-bandwidth/)
+- **[Mirror State](https://github.com/GeltraxGT/mirror-state)** — optimistic UI state mirror: zero perceived latency, conflicts surfaced never silently overwritten · [live demo](https://geltraxgt.github.io/mirror-state/)
 
 ### Building
 
