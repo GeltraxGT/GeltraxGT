@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121847"><img src="assets/hero.svg?v=202612121847" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121847"><img src="assets/panel.svg?v=202612121847" width="65.6%" align="top" alt="Now building: Kintsugi Protocol, Lighthouse Protocol, Sonar Protocol, Mycelium Network, Immune Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612121902"><img src="assets/hero.svg?v=202612121902" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121902"><img src="assets/panel.svg?v=202612121902" width="65.6%" align="top" alt="Now building: Coral Protocol, Alchemy Protocol, Bridge Protocol, Kintsugi Protocol, Mycelium Network, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -131,6 +131,21 @@ Craft and instruments, borrowed as protocol shapes. Same rules — spec, working
 - **[Quipu Protocol](https://github.com/GeltraxGT/quipu-protocol)** — knotted-cord records, tactile encoding · [live demo](https://geltraxgt.github.io/quipu-protocol/)
 - **[Compass Protocol](https://github.com/GeltraxGT/compass-protocol)** — direction not destination; gradient following · [live demo](https://geltraxgt.github.io/compass-protocol/)
 - **[Observatory Protocol](https://github.com/GeltraxGT/observatory-protocol)** — scarce telescope time against weather · [live demo](https://geltraxgt.github.io/observatory-protocol/)
+
+### Crazy slate seven
+
+Elements and workshops, borrowed as protocol shapes. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Coral Protocol](https://github.com/GeltraxGT/coral-protocol)** — reef accretion, symbionts, bleaching under stress · [live demo](https://geltraxgt.github.io/coral-protocol/)
+- **[Clockwork Protocol](https://github.com/GeltraxGT/clockwork-protocol)** — escapement scheduling, mainspring budgets · [live demo](https://geltraxgt.github.io/clockwork-protocol/)
+- **[Garden Protocol](https://github.com/GeltraxGT/garden-protocol)** — companion planting for services · [live demo](https://geltraxgt.github.io/garden-protocol/)
+- **[Kite Protocol](https://github.com/GeltraxGT/kite-protocol)** — tethered edge compute on demand wind · [live demo](https://geltraxgt.github.io/kite-protocol/)
+- **[Watershed Protocol](https://github.com/GeltraxGT/watershed-protocol)** — data catchment, dams and floodplains · [live demo](https://geltraxgt.github.io/watershed-protocol/)
+- **[Kiln Protocol](https://github.com/GeltraxGT/kiln-protocol)** — batch firing, one curve for the load · [live demo](https://geltraxgt.github.io/kiln-protocol/)
+- **[Loom Protocol](https://github.com/GeltraxGT/loom-protocol)** — weaving execution threads, warp and weft · [live demo](https://geltraxgt.github.io/loom-protocol/)
+- **[Hourglass Protocol](https://github.com/GeltraxGT/hourglass-protocol)** — time budgets as sand · [live demo](https://geltraxgt.github.io/hourglass-protocol/)
+- **[Bridge Protocol](https://github.com/GeltraxGT/bridge-protocol)** — load limits, tolls, resonance danger · [live demo](https://geltraxgt.github.io/bridge-protocol/)
+- **[Alchemy Protocol](https://github.com/GeltraxGT/alchemy-protocol)** — transmutation pipelines, lead to gold · [live demo](https://geltraxgt.github.io/alchemy-protocol/)
 
 ### Building
 
