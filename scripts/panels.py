@@ -354,8 +354,8 @@ def hero_svg():
 
 # ---------------------------------------------------------------- panel
 PROJECTS = ["Campfire Cooking", "CI Healer", "Paper-to-Playable",
-            "Ask My Repos", "Commit Archaeologist", "MacCleaner",
-            "Papier", "Skill-Info"]
+            "Agent Swarm Theatre", "Ask My Repos", "Commit Archaeologist",
+            "MacCleaner", "Papier", "Skill-Info"]
 HIGHLIGHT = "Campfire Cooking"
 
 
