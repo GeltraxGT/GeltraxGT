@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate GeltraxGT's profile panels: assets/hero.svg + assets/panel.svg.
+"""Generate GeltraxGT's profile panels: assets/hero.svg + assets/panel-v2.svg.
 
 Pixel-art animated SVGs in the style of a two-panel profile header:
   hero.svg  - pixel whale + koi scene with bio lines (static art)
-  panel.svg - "Now building" chips + GitHub last-12-months pixel stats
+  panel-v2.svg - "Now building" chips + GitHub last-12-months pixel stats
 
 Data comes from the GitHub GraphQL API. In CI the token is GITHUB_TOKEN;
 locally a saved GraphQL response can be rendered with --data snapshot.json.
@@ -624,7 +624,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", help="render from a saved GraphQL response JSON")
     ap.add_argument("--out", default=os.path.join(ROOT, "assets"),
-                    help="output directory for hero.svg / panel.svg")
+                    help="output directory for hero.svg / panel-v2.svg")
     args = ap.parse_args()
 
     if args.data:
@@ -640,7 +640,7 @@ def main():
 
     os.makedirs(args.out, exist_ok=True)
     changed = False
-    for name, svg in [("hero.svg", hero_svg()), ("panel.svg", panel_svg(data))]:
+    for name, svg in [("hero.svg", hero_svg()), ("panel-v2.svg", panel_svg(data))]:
         path = os.path.join(args.out, name)
         old = open(path).read() if os.path.exists(path) else None
         if old != svg:
@@ -656,7 +656,7 @@ def main():
             stamp = datetime.datetime.now(datetime.timezone.utc).strftime(
                 "%Y%m%d%H%M")
             src = open(readme).read()
-            new = re.sub(r"(assets/(?:hero|panel)\.svg)\?v=\d+",
+            new = re.sub(r"(assets/(?:hero|panel-v2)\.svg)\?v=\d+",
                          rf"\1?v={stamp}", src)
             if new != src:
                 open(readme, "w").write(new)
