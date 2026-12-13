@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612121902"><img src="assets/hero.svg?v=202612121902" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612121902"><img src="assets/panel.svg?v=202612121902" width="65.6%" align="top" alt="Now building: Coral Protocol, Alchemy Protocol, Bridge Protocol, Kintsugi Protocol, Mycelium Network, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612130909"><img src="assets/hero.svg?v=202612130909" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel.svg?v=202612130909"><img src="assets/panel.svg?v=202612130909" width="65.6%" align="top" alt="Now building: Phoenix Protocol, Bonsai Protocol, Tea Ceremony Protocol, Coral Protocol, Kintsugi Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -146,6 +146,21 @@ Elements and workshops, borrowed as protocol shapes. Same rules — spec, workin
 - **[Hourglass Protocol](https://github.com/GeltraxGT/hourglass-protocol)** — time budgets as sand · [live demo](https://geltraxgt.github.io/hourglass-protocol/)
 - **[Bridge Protocol](https://github.com/GeltraxGT/bridge-protocol)** — load limits, tolls, resonance danger · [live demo](https://geltraxgt.github.io/bridge-protocol/)
 - **[Alchemy Protocol](https://github.com/GeltraxGT/alchemy-protocol)** — transmutation pipelines, lead to gold · [live demo](https://geltraxgt.github.io/alchemy-protocol/)
+
+### Crazy slate eight
+
+Signals and slow systems, borrowed as protocol shapes. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Semaphore Protocol](https://github.com/GeltraxGT/semaphore-protocol)** — flag signalling, relay towers, fog · [live demo](https://geltraxgt.github.io/semaphore-protocol/)
+- **[Bonsai Protocol](https://github.com/GeltraxGT/bonsai-protocol)** — pruning as architecture · [live demo](https://geltraxgt.github.io/bonsai-protocol/)
+- **[Phoenix Protocol](https://github.com/GeltraxGT/phoenix-protocol)** — designed crash-and-rebirth, ash state · [live demo](https://geltraxgt.github.io/phoenix-protocol/)
+- **[Volcano Protocol](https://github.com/GeltraxGT/volcano-protocol)** — pressure, vents, eruption flush · [live demo](https://geltraxgt.github.io/volcano-protocol/)
+- **[Windmill Protocol](https://github.com/GeltraxGT/windmill-protocol)** — energy-harvesting compute · [live demo](https://geltraxgt.github.io/windmill-protocol/)
+- **[Thermostat Protocol](https://github.com/GeltraxGT/thermostat-protocol)** — control loops for autoscaling · [live demo](https://geltraxgt.github.io/thermostat-protocol/)
+- **[Tea Ceremony Protocol](https://github.com/GeltraxGT/tea-ceremony-protocol)** — ritual handshake, anti-abuse friction · [live demo](https://geltraxgt.github.io/tea-ceremony-protocol/)
+- **[Pneumatic Protocol](https://github.com/GeltraxGT/pneumatic-protocol)** — tube transport for messages · [live demo](https://geltraxgt.github.io/pneumatic-protocol/)
+- **[Archive Protocol](https://github.com/GeltraxGT/archive-protocol)** — reading-room storage, digitisation on demand · [live demo](https://geltraxgt.github.io/archive-protocol/)
+- **[Traffic Protocol](https://github.com/GeltraxGT/traffic-protocol)** — signal timing, green waves, gridlock · [live demo](https://geltraxgt.github.io/traffic-protocol/)
 
 ### Building
 
