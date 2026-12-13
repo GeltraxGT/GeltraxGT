@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612131018"><img src="assets/hero.svg?v=202612131018" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612131018"><img src="assets/panel-v2.svg?v=202612131018" width="65.6%" align="top" alt="Now building: Rotor Protocol, Veil Protocol, Synapse Protocol, Phoenix Protocol, Kintsugi Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612131031"><img src="assets/hero.svg?v=202612131031" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612131031"><img src="assets/panel-v2.svg?v=202612131031" width="65.6%" align="top" alt="Now building: Kaleidoscope Protocol, Telegraph Protocol, Sundial Protocol, Rotor Protocol, Kintsugi Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -176,6 +176,21 @@ Next-gen encryption and hidden communication, borrowed as protocol shapes. Resea
 - **[Quorum Protocol](https://github.com/GeltraxGT/quorum-protocol)** — k-of-n threshold approval · [live demo](https://geltraxgt.github.io/quorum-protocol/)
 - **[Darkroom Protocol](https://github.com/GeltraxGT/darkroom-protocol)** — rotating dead drops · [live demo](https://geltraxgt.github.io/darkroom-protocol/)
 - **[Aegis Protocol](https://github.com/GeltraxGT/aegis-protocol)** — hybrid post-quantum handshake · [live demo](https://geltraxgt.github.io/aegis-protocol/)
+
+### Crazy slate ten
+
+Old instruments, borrowed as protocol shapes. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Sextant Protocol](https://github.com/GeltraxGT/sextant-protocol)** — position from angles; outage insurance, geometry is destiny · [demo](https://geltraxgt.github.io/sextant-protocol/)
+- **[Astrolabe Protocol](https://github.com/GeltraxGT/astrolabe-protocol)** — analog plates; precomputation dies on context switches · [demo](https://geltraxgt.github.io/astrolabe-protocol/)
+- **[Sundial Protocol](https://github.com/GeltraxGT/sundial-protocol)** — time from shadows; NTP wins, sky wins outages · [demo](https://geltraxgt.github.io/sundial-protocol/)
+- **[Abacus Protocol](https://github.com/GeltraxGT/abacus-protocol)** — bead arithmetic; beads buy audit, registers buy speed · [demo](https://geltraxgt.github.io/abacus-protocol/)
+- **[Telegraph Protocol](https://github.com/GeltraxGT/telegraph-protocol)** — Morse codes; frequency advantage narrower than legend · [demo](https://geltraxgt.github.io/telegraph-protocol/)
+- **[Typewriter Protocol](https://github.com/GeltraxGT/typewriter-protocol)** — typebar jams; alphabetical beats QWERTY in-model · [demo](https://geltraxgt.github.io/typewriter-protocol/)
+- **[Phonograph Protocol](https://github.com/GeltraxGT/phonograph-protocol)** — groove storage; digital wins, analog legible · [demo](https://geltraxgt.github.io/phonograph-protocol/)
+- **[Kaleidoscope Protocol](https://github.com/GeltraxGT/kaleidoscope-protocol)** — symmetry generation; mirrors multiply appearance, not information · [demo](https://geltraxgt.github.io/kaleidoscope-protocol/)
+- **[Periscope Protocol](https://github.com/GeltraxGT/periscope-protocol)** — indirect observation; notices everything, stares at nothing · [demo](https://geltraxgt.github.io/periscope-protocol/)
+- **[Barometer Protocol](https://github.com/GeltraxGT/barometer-protocol)** — pressure forecasting; falling glass, false alarms priced · [demo](https://geltraxgt.github.io/barometer-protocol/)
 
 ### Building
 
