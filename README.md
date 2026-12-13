@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612130927"><img src="assets/hero.svg?v=202612130927" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612130929"><img src="assets/panel-v2.svg?v=202612130929" width="65.6%" align="top" alt="Now building: Phoenix Protocol, Bonsai Protocol, Tea Ceremony Protocol, Coral Protocol, Kintsugi Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612131018"><img src="assets/hero.svg?v=202612131018" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612131018"><img src="assets/panel-v2.svg?v=202612131018" width="65.6%" align="top" alt="Now building: Rotor Protocol, Veil Protocol, Synapse Protocol, Phoenix Protocol, Kintsugi Protocol, Pulse Protocol, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -161,6 +161,21 @@ Signals and slow systems, borrowed as protocol shapes. Same rules — spec, work
 - **[Pneumatic Protocol](https://github.com/GeltraxGT/pneumatic-protocol)** — tube transport for messages · [live demo](https://geltraxgt.github.io/pneumatic-protocol/)
 - **[Archive Protocol](https://github.com/GeltraxGT/archive-protocol)** — reading-room storage, digitisation on demand · [live demo](https://geltraxgt.github.io/archive-protocol/)
 - **[Traffic Protocol](https://github.com/GeltraxGT/traffic-protocol)** — signal timing, green waves, gridlock · [live demo](https://geltraxgt.github.io/traffic-protocol/)
+
+### Crazy slate nine
+
+Next-gen encryption and hidden communication, borrowed as protocol shapes. Research toys, not production security — each with a threat model, attack simulations and an honest why-not-yet. Same rules — spec, working implementation, honest benchmark, losses included.
+
+- **[Rotor Protocol](https://github.com/GeltraxGT/rotor-protocol)** — rotatory encryption, fresh key every message · [live demo](https://geltraxgt.github.io/rotor-protocol/)
+- **[Veil Protocol](https://github.com/GeltraxGT/veil-protocol)** — metadata hiding, cover traffic · [live demo](https://geltraxgt.github.io/veil-protocol/)
+- **[Synapse Protocol](https://github.com/GeltraxGT/synapse-protocol)** — better-than-MCP agent/tool protocol · [live demo](https://geltraxgt.github.io/synapse-protocol/)
+- **[Prism Protocol](https://github.com/GeltraxGT/prism-protocol)** — split across channels, threshold reconstruction · [live demo](https://geltraxgt.github.io/prism-protocol/)
+- **[Honeycomb Protocol](https://github.com/GeltraxGT/honeycomb-protocol)** — group E2E, tree rekeying · [live demo](https://geltraxgt.github.io/honeycomb-protocol/)
+- **[ChronoKey Protocol](https://github.com/GeltraxGT/chronokey-protocol)** — time-window keys · [live demo](https://geltraxgt.github.io/chronokey-protocol/)
+- **[Mirage Protocol](https://github.com/GeltraxGT/mirage-protocol)** — decoy deniability, honestly modelled · [live demo](https://geltraxgt.github.io/mirage-protocol/)
+- **[Quorum Protocol](https://github.com/GeltraxGT/quorum-protocol)** — k-of-n threshold approval · [live demo](https://geltraxgt.github.io/quorum-protocol/)
+- **[Darkroom Protocol](https://github.com/GeltraxGT/darkroom-protocol)** — rotating dead drops · [live demo](https://geltraxgt.github.io/darkroom-protocol/)
+- **[Aegis Protocol](https://github.com/GeltraxGT/aegis-protocol)** — hybrid post-quantum handshake · [live demo](https://geltraxgt.github.io/aegis-protocol/)
 
 ### Building
 
