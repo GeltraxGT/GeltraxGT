@@ -370,8 +370,14 @@ PROJECTS = ["Phoenix Protocol", "Bonsai Protocol", "Tea Ceremony Protocol",
 HIGHLIGHT = "Phoenix Protocol"
 
 
-def chip_width(name):
-    return round(len(name) * 6.9) + 22
+# Fixed 3x3 chip grid: every chip the same width, one uniform gap
+# horizontally and vertically, block flush with the panel's right padding.
+# (Variable-width chips wrapped raggedly: rows ended at different x with
+# large dead space on the right.)
+CHIP_COLS = 3
+CHIP_GAP = 8
+CHIP_H = 24
+CHIP_FONT = 12
 
 
 def panel_svg(data):
@@ -393,19 +399,18 @@ def panel_svg(data):
     parts.append(text(PAD, 132, "public repos", 12, GREY))
 
     chips_x0, chips_x1 = 128, W - PAD
-    x, y = chips_x0, 58
-    for name in PROJECTS:
-        w = chip_width(name)
-        if x + w > chips_x1:
-            x, y = chips_x0, y + 32
+    chip_w = (chips_x1 - chips_x0 - (CHIP_COLS - 1) * CHIP_GAP) / CHIP_COLS
+    for i, name in enumerate(PROJECTS):
+        col, row = i % CHIP_COLS, i // CHIP_COLS
+        x = chips_x0 + col * (chip_w + CHIP_GAP)
+        y = 58 + row * (CHIP_H + CHIP_GAP)
         hl = name == HIGHLIGHT
         dash = ' stroke-dasharray="4 3"' if hl else ""
         parts.append(
-            f'<rect x="{x}" y="{y}" width="{w}" height="24" rx="7" '
+            f'<rect x="{x:.1f}" y="{y}" width="{chip_w:.1f}" height="{CHIP_H}" rx="7" '
             f'fill="{CHIP_BG}" stroke="{ORANGE if hl else CHIP_BORDER}"{dash}/>')
-        parts.append(text(x + w / 2, y + 16, name, 12.5,
+        parts.append(text(x + chip_w / 2, y + 16, name, CHIP_FONT,
                           ORANGE if hl else "#c9d4e0", anchor="middle"))
-        x += w + 8
 
     parts.append(f'<line x1="{PAD}" y1="162" x2="{W - PAD}" y2="162" '
                  f'stroke="{CARD_BORDER}"/>')
