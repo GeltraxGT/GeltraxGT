@@ -1,4 +1,4 @@
-<p><picture><source srcset="assets/hero.svg?v=202612131341"><img src="assets/hero.svg?v=202612131341" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612131341"><img src="assets/panel-v2.svg?v=202612131341" width="65.6%" align="top" alt="Now building: Restless, Kaleidoscope, Telegraph, Rotor, Kintsugi, Pulse, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
+<p><picture><source srcset="assets/hero.svg?v=202612131341"><img src="assets/hero.svg?v=202612131341" width="33.3%" align="top" alt="@GeltraxGT — I build games, apps &amp; living worlds. Agents do the heavy lifting, I make the calls. Build. Ship. Repeat."/></picture> <picture><source srcset="assets/panel-v2.svg?v=202612131613"><img src="assets/panel-v2.svg?v=202612131613" width="65.6%" align="top" alt="Now building: Restless Protocol, Kaleidoscope, Telegraph, Rotor, Kintsugi, Pulse, Skill-Info, Teleport RPC and CI Healer. GitHub activity over the last 12 months: contributions, commits, pull requests, issues and languages."/></picture></p>
 
 <p><a href="https://geltraxgt.github.io/repo-pet/"><img src="https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg" width="33.3%" align="top" alt="Pip, the commit sprite — a pixel pet fed by real GitHub activity"/></a> <a href="https://geltraxgt.github.io/living-readme/"><img src="https://raw.githubusercontent.com/GeltraxGT/living-readme/main/assets/living.svg" width="65.6%" align="top" alt="Living README — a pixel ocean that reacts to real GitHub activity"/></a></p>
 
@@ -194,7 +194,7 @@ Old instruments, borrowed as protocol shapes. Same rules — spec, working imple
 
 ### Building
 
-- **[Restless](https://github.com/GeltraxGT/restless)** — no REST, no cache, no polling: live state + diffs, Edge/Blob/Bridge ecosystem, ready to use · [demo](https://geltraxgt.github.io/restless/)
+- **[Restless Protocol](https://github.com/GeltraxGT/restless)** — no REST, no cache, no polling: live state + diffs, Edge/Blob/Bridge ecosystem, ready to use · [demo](https://geltraxgt.github.io/restless/)
 - **[Skill-Info](https://github.com/GeltraxGT/Skill-Info)** — agent skills + UI component, icon and font library, downloadable
 - **[School-Everything](https://github.com/GeltraxGT/School-Everything)** — multi-tenant school platform, Go backend with Flutter and React front ends
 - **[Uniminute](https://github.com/GeltraxGT/uniminute_New)** — campus food and grocery delivery app in Flutter
