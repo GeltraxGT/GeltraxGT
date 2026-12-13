@@ -360,14 +360,14 @@ def hero_svg():
 
 # ---------------------------------------------------------------- panel
 # GeltraxGT-only showcase (owner direction 2026-12-12): every chip is a
-# public GeltraxGT repo. Highlight = newest flagship (crazy slate 9 lead).
-# Mix: slate 9 (Rotor/Veil/Synapse), slate 8 (Phoenix),
+# public GeltraxGT repo. Highlight = newest flagship (crazy slate 10).
+# Mix: slate 10 (Kaleidoscope/Telegraph/Sundial), slate 9 (Rotor),
 # slate 6 (Kintsugi), Future Stack (Pulse), connections (Teleport),
 # Crazy Concepts (CI Healer) and Skill-Info. Order wraps 3x3.
-PROJECTS = ["Rotor Protocol", "Veil Protocol", "Synapse Protocol",
-            "Phoenix Protocol", "Kintsugi Protocol", "Pulse Protocol",
+PROJECTS = ["Kaleidoscope Protocol", "Telegraph Protocol", "Sundial Protocol",
+            "Rotor Protocol", "Kintsugi Protocol", "Pulse Protocol",
             "Skill-Info", "Teleport RPC", "CI Healer"]
-HIGHLIGHT = "Rotor Protocol"
+HIGHLIGHT = "Kaleidoscope Protocol"
 
 
 # Fixed 3x3 chip grid: every chip the same width, one uniform gap
@@ -393,7 +393,7 @@ def panel_svg(data):
 
     # --- Now building
     parts.append(text(PAD, 44, "Now building", 18, INK, "700"))
-    parts.append(text(W - PAD, 44, "agents · protocols · encryption &amp; hidden comms", 12, GREY,
+    parts.append(text(W - PAD, 44, "agents · protocols · old instruments", 12, GREY,
                       anchor="end"))
     parts.append(text(PAD, 112, str(data["public_repos"]), 46, INK, "700"))
     parts.append(text(PAD, 132, "public repos", 12, GREY))
