@@ -8,6 +8,8 @@ Pixel-art animated SVGs in the style of a two-panel profile header:
 Data comes from the GitHub GraphQL API. In CI the token is GITHUB_TOKEN;
 locally a saved GraphQL response can be rendered with --data snapshot.json.
 When a panel changes, the ?v= cache-buster in README.md is bumped.
+It never rewrites any other README content: the short portfolio README
+stays short, and the full project list lives in PROJECTS.md.
 """
 import argparse
 import datetime
@@ -659,6 +661,12 @@ def main():
             new = re.sub(r"(assets/(?:hero|panel-v2)\.svg)\?v=\d+",
                          rf"\1?v={stamp}", src)
             if new != src:
+                # Guard: the daily refresh may only bump the ?v=
+                # cache-buster. If anything else would change, refuse
+                # to write rather than restore/overwrite README content.
+                norm = lambda s: re.sub(r"\?v=\d+", "?v=X", s)
+                assert norm(new) == norm(src), \
+                    "README changed beyond ?v= bump; refusing to write"
                 open(readme, "w").write(new)
                 print(f"bumped README panel version to {stamp}")
 
